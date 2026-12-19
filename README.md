@@ -1,1 +1,0 @@
-# Naitik-quiz
